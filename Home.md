@@ -1,1 +1,1 @@
-https://github.com/pages-themes/leap-day#customizing
+https://github.com/jekyll/minima#customizing-templates
